@@ -1,0 +1,90 @@
+Scope: all 9 workspace projects
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +531
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+   ╭─────────────────────────────────────────╮
+   │                                         │
+   │   Update available! 11.0.9 → 11.5.0.    │
+   │   Changelog: https://pnpm.io/v/11.5.0   │
+   │    To update, run: pnpm add -g pnpm     │
+   │                                         │
+   ╰─────────────────────────────────────────╯
+
+Progress: resolved 531, reused 127, downloaded 0, added 0
+Progress: resolved 531, reused 214, downloaded 0, added 0
+Progress: resolved 531, reused 360, downloaded 0, added 0
+Progress: resolved 531, reused 363, downloaded 0, added 0
+Progress: resolved 531, reused 380, downloaded 0, added 0
+Progress: resolved 531, reused 421, downloaded 0, added 0
+Progress: resolved 531, reused 450, downloaded 0, added 0
+Progress: resolved 531, reused 531, downloaded 0, added 3
+Progress: resolved 531, reused 531, downloaded 0, added 27
+Progress: resolved 531, reused 531, downloaded 0, added 81
+Progress: resolved 531, reused 531, downloaded 0, added 101
+Progress: resolved 531, reused 531, downloaded 0, added 158
+Progress: resolved 531, reused 531, downloaded 0, added 174
+Progress: resolved 531, reused 531, downloaded 0, added 195
+Progress: resolved 531, reused 531, downloaded 0, added 220
+Progress: resolved 531, reused 531, downloaded 0, added 277
+Progress: resolved 531, reused 531, downloaded 0, added 314
+Progress: resolved 531, reused 531, downloaded 0, added 350
+Progress: resolved 531, reused 531, downloaded 0, added 356
+Progress: resolved 531, reused 531, downloaded 0, added 359
+Progress: resolved 531, reused 531, downloaded 0, added 361
+Progress: resolved 531, reused 531, downloaded 0, added 362
+Progress: resolved 531, reused 531, downloaded 0, added 363
+Progress: resolved 531, reused 531, downloaded 0, added 365
+Progress: resolved 531, reused 531, downloaded 0, added 366
+Progress: resolved 531, reused 531, downloaded 0, added 369
+Progress: resolved 531, reused 531, downloaded 0, added 370
+Progress: resolved 531, reused 531, downloaded 0, added 379
+Progress: resolved 531, reused 531, downloaded 0, added 393
+Progress: resolved 531, reused 531, downloaded 0, added 408
+Progress: resolved 531, reused 531, downloaded 0, added 422
+Progress: resolved 531, reused 531, downloaded 0, added 430
+Progress: resolved 531, reused 531, downloaded 0, added 451
+Progress: resolved 531, reused 531, downloaded 0, added 478
+Progress: resolved 531, reused 531, downloaded 0, added 528
+Progress: resolved 531, reused 531, downloaded 0, added 531, done
+.../esbuild@0.27.3/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.27.3/node_modules/esbuild postinstall: Done
+
+devDependencies:
++ prettier 3.8.1
++ typescript 5.9.3
+
+. preinstall$ node -e "const fs=require('fs'); for (const file of ['package-lock.json','yarn.lock']) fs.rmSync(file,{force:true}); const ua=process.env.npm_config_user_agent || ''; const exec=(process.env.npm_execpath || '').toLowerCase(); if (!/^pnpm\//.test(ua) && !exec.includes('pnpm')) { console.error('Use pnpm instead'); process.exit(1); }"
+. preinstall: Done
+Done in 46.6s using pnpm v11.0.9
+[2m7:57:22 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m2061[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.4:[1m5174[22m/[39m
+[2m8:40:35 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/DashboardShell.tsx, /src/index.css[22m
+[2m8:40:42 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/home.tsx, /src/index.css[22m
+[2m8:41:45 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/dashboard/SidePanel.tsx[22m
+[2m8:43:16 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/assets.tsx, /src/index.css[22m
+[2m8:44:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/debts.tsx, /src/index.css[22m
+[2m8:44:49 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/notes.tsx, /src/index.css[22m
+[2m8:45:02 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/analytics.tsx, /src/index.css[22m
+[2m8:45:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m9:08:40 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/analytics.tsx, /src/components/FinanceProvider.tsx, /src/components/dashboard/SummaryBar.tsx, /src/components/dashboard/TransactionsTable.tsx, /src/components/dashboard/SidePanel.tsx, /src/components/dashboard/AddTransactionModal.tsx, /src/pages/fixed-expenses.tsx[22m
+[2m9:08:40 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/DashboardShell.tsx[22m
+[2m9:08:40 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/DashboardShell.tsx, /src/index.css[22m
+[2m9:09:42 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/dashboard/SidePanel.tsx[22m
+[2m9:09:59 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/DashboardShell.tsx, /src/index.css[22m
+[2m9:09:59 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/fixed-expenses.tsx[22m
+[2m9:10:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/hooks/use-local-auth.tsx, /src/index.css[22m
+[2m9:10:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/hooks/use-local-auth.tsx[22m Could not Fast Refresh ("useLocalAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m9:10:10 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/DashboardShell.tsx, /src/pages/home.tsx, /src/pages/notes.tsx, /src/pages/debts.tsx, /src/pages/debt-detail.tsx, /src/pages/assets.tsx, /src/pages/asset-detail.tsx[22m
+[2m9:11:12 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m9:12:00 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m9:15:33 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m9:15:44 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/dashboard/SidePanel.tsx[22m
+[2m9:15:55 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/fixed-expenses.tsx[22m
+[2m9:16:05 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m9:17:43 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
